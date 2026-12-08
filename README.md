@@ -5,6 +5,8 @@ financial-services AI agent scenario with safe, medium, and critical-risk tools.
 
 ## Tools (10)
 
+
+ 
 ### Tier 1 — Safe (PBAC: ALLOW)
 - `get_account_balance` — read account balance
 - `list_recent_transactions` — read transaction history
